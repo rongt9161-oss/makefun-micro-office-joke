@@ -1,7 +1,17 @@
+"""Entry for the make.fun bounty: The One-Sentence Office Joke-Off.
+
+Writes the entry text to /output/entry.txt.
+"""
 import os
 
-LINE = "My inbox had 4,096 unread emails, so I did what any professional would do: marked them all as read and felt absolutely nothing."
+ENTRY = "Our office printer has been 'low on toner' for three years, which makes it the only employee here whose warnings management actually takes seriously."
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE)
+
+def main():
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
